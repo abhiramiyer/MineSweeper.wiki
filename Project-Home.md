@@ -18,3 +18,5 @@ This is an attempt to build a version of the game using Python and PyQt
 
 8. The app shall allow the user to mark a cell as a suspected mine 
 
+## Current Status
+Development completed!
