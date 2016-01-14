@@ -1,7 +1,10 @@
 # Welcome to the MineSweeper wiki!
 This is an attempt to build a version of the game using Python and PyQt
 
-## Requirements
+## Current Status
+Development completed! Download the source code and launch Minesweeper.pyw
+
+## Requirements 
 1. The app shall offer three levels of difficulty (Beginner, Intermediate, Expert) to choose from. When starting a new game, the game shall start at the difficulty level chosen previously by the user or default to Beginner
 
 2. Beginner board shall be 9x9 grid with 10 mines. Intermediate- 16x16 with 40 mines. Expert – 16x30 with 99 mines
@@ -18,8 +21,3 @@ This is an attempt to build a version of the game using Python and PyQt
 
 8. The app shall allow the user to mark a cell as a suspected mine 
 
-## Current Status
-Development completed!
-
-## How to launch the game
-Download the source code and launch Minesweeper.pyw
