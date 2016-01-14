@@ -20,3 +20,6 @@ This is an attempt to build a version of the game using Python and PyQt
 
 ## Current Status
 Development completed!
+
+## How to launch the game
+Download the source code and launch Minesweeper.pyw
